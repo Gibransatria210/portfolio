@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Gibran Satria</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <span class="nav-logo">GS.suki</span>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <p class="hero-tag">Portfolio Website</p>
+      <h1>Gibran<br><span>Satria</span><br>Saidin</h1>
+      <p class="hero-desc">
+        Mahasiswa S1 Teknik Komputer di Telkom University Surabaya yang fokus pada jaringan komputer, cloud computing, robotika, embedded system, dan cybersecurity.
+      </p>
+      <div class="hero-btns">
+        <a href="cv.pdf" class="btn-primary" download>Download CV</a>
+        <a href="#contact" class="btn-outline">Contact</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-wrap">
+        <img src="suki.jpg" alt="Gibran Satria" onerror="this.style.opacity='0';">
+      </div>
+      <p class="hero-stat">
+        <strong>Telkom University Surabaya</strong>
+      </p>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="section-inner">
+      <p class="section-label">01 · About</p>
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="about-grid">
+        <div class="about-cell">
+          <p class="about-num">[ 01 ]</p>
+          <h3>Pendidikan</h3>
+          <p>Mahasiswa S1 Teknik Komputer di Telkom University Surabaya dengan minat pada jaringan komputer, elektronika, cloud computing, dan keamanan sistem.</p>
+        </div>
+        <div class="about-cell">
+          <p class="about-num">[ 02 ]</p>
+          <h3>Pengalaman</h3>
+          <p>Memiliki pengalaman proyek robotika seperti drone dan lane follower berbasis mikrokontroler serta terbiasa menggunakan Linux Ubuntu.</p>
+        </div>
+        <div class="about-cell">
+          <p class="about-num">[ 03 ]</p>
+          <h3>Tujuan</h3>
+          <p>Mengembangkan kemampuan teknis dan profesional di bidang embedded system, jaringan komputer, dan cybersecurity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-inner">
+      <p class="section-label">02 · Skills</p>
+      <h2 class="section-title">Kemampuan</h2>
+      <div class="skills-grid">
+        <div class="skills-block">
+          <h3>Hard Skills</h3>
+          <div class="tag-list">
+            <span class="tag">C / C++</span>
+            <span class="tag">Python</span>
+            <span class="tag">Arduino</span>
+            <span class="tag">ESP32</span>
+            <span class="tag">Linux Ubuntu</span>
+            <span class="tag">Cloud Computing</span>
+            <span class="tag">Jaringan Komputer</span>
+            <span class="tag">Cisco Packet Tracer</span>
+            <span class="tag">Robotika</span>
+            <span class="tag">Elektronika</span>
+            <span class="tag">Troubleshooting</span>
+          </div>
+        </div>
+        <div class="skills-block">
+          <h3>Soft Skills</h3>
+          <div class="tag-list">
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Leadership</span>
+            <span class="tag">Komunikasi</span>
+            <span class="tag">Kerja Tim</span>
+            <span class="tag">Adaptasi Cepat</span>
+            <span class="tag">Manajemen Waktu</span>
+            <span class="tag">Kreativitas</span>
+            <span class="tag">Kemauan Belajar</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="section-inner">
+      <p class="section-label">03 · Projects</p>
+      <h2 class="section-title">Proyek</h2>
+      <div class="proj-grid">
+        <div class="proj-card">
+          <p class="proj-idx">[ 01 ]</p>
+          <div class="proj-thumb">✦</div>
+          <h3>Drone Project</h3>
+          <p>Pengembangan dan perakitan drone untuk kebutuhan monitoring dan eksperimen robotika berbasis mikrokontroler.</p>
+          <div class="tag-list">
+            <span class="tag">Arduino</span>
+            <span class="tag">ESP32</span>
+            <span class="tag">C++</span>
+          </div>
+        </div>
+        <div class="proj-card">
+          <p class="proj-idx">[ 02 ]</p>
+          <div class="proj-thumb">◈</div>
+          <h3>Lane Follower Robot</h3>
+          <p>Robot line follower berbasis sensor infrared dengan algoritma PID dan optimasi kecepatan gerak.</p>
+          <div class="tag-list">
+            <span class="tag">PID</span>
+            <span class="tag">Arduino</span>
+            <span class="tag">Sensor IR</span>
+          </div>
+        </div>
+        <div class="proj-card">
+          <p class="proj-idx">[ 03 ]</p>
+          <div class="proj-thumb">⬡</div>
+          <h3>Analisis Rangkaian</h3>
+          <p>Simulasi dan analisis rangkaian listrik menggunakan metode Mesh, Thevenin, dan Jembatan Wheatstone.</p>
+          <div class="tag-list">
+            <span class="tag">Proteus</span>
+            <span class="tag">Multisim</span>
+            <span class="tag">Elektronika</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-inner">
+      <p class="section-label">04 · Experience</p>
+      <h2 class="section-title">Pengalaman Organisasi</h2>
+      <div class="exp-list">
+        <div class="exp-item">
+          <div class="exp-period">2025 – 2026</div>
+          <div>
+            <p class="exp-org">ENTREPRENEUR COMMUNITY · TELKOM UNIVERSITY SURABAYA</p>
+            <h3 class="exp-role">Human Resource Staff</h3>
+            <ul class="exp-desc">
+              <li>Mengelola administrasi anggota komunitas</li>
+              <li>Membantu recruitment dan pengembangan anggota</li>
+              <li>Menjaga komunikasi internal komunitas</li>
+              <li>Mendukung pelaksanaan event dan program kerja</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-period">2024 – 2025</div>
+          <div>
+            <p class="exp-org">ROBOTIKA · TELKOM UNIVERSITY SURABAYA</p>
+            <h3 class="exp-role">Staff Robotika – Drone & Line Follower</h3>
+            <ul class="exp-desc">
+              <li>Merakit dan memprogram robotika berbasis mikrokontroler</li>
+              <li>Melakukan testing dan troubleshooting hardware/software</li>
+              <li>Mengembangkan sistem kendali drone dan line follower</li>
+              <li>Bekerja sama dalam pengembangan proyek robotika</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section-inner">
+      <p class="section-label">05 · Contact</p>
+      <h2 class="section-title">Hubungi Saya</h2>
+      <div class="contact-inner">
+        <div class="contact-chips">
+          <a href="mailto:gibransatria210@gmail.com" class="contact-row">
+            <span class="contact-key">Email</span>
+            <span class="contact-val">gibransatria210@gmail.com</span>
+            <span class="contact-arrow">↗</span>
+          </a>
+          <a href="tel:+6281217344474" class="contact-row">
+            <span class="contact-key">Phone</span>
+            <span class="contact-val">+62 812-1734-4474</span>
+            <span class="contact-arrow">↗</span>
+          </a>
+          <a href="https://instagram.com/gibranezz_" target="_blank" rel="noopener" class="contact-row">
+            <span class="contact-key">Instagram</span>
+            <span class="contact-val">@gibranezz_</span>
+            <span class="contact-arrow">↗</span>
+          </a>
+          <a href="https://github.com/Gibransatria210" target="_blank" rel="noopener" class="contact-row">
+            <span class="contact-key">GitHub</span>
+            <span class="contact-val">github.com/Gibransatria210</span>
+            <span class="contact-arrow">↗</span>
+          </a>
+          <div class="contact-row">
+            <span class="contact-key">Location</span>
+            <span class="contact-val">Surabaya, Indonesia</span>
+            <span class="contact-arrow"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Gibran Satria Saidin</p>
+    <p>S1 Teknik Komputer · Telkom University Surabaya</p>
+  </footer>
+
+</body>
+</html>
